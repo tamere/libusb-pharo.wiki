@@ -28,7 +28,7 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | uint8_t libusb_get_bus_number (libusb_device *dev)                           | #libusbGetBusNumber: |
 | uint8_t libusb_get_port_number (libusb_device *dev)                          | #libusbGetPortNumber: |
 | int libusb_get_port_numbers (libusb_device *dev, uint8_t *port_numbers, int port_numbers_len) | **Not implemented (yet)** |
-| int libusb_get_port_path (libusb_context *ctx, libusb_device *dev, uint8_t *port_numbers, uint8_t port_numbers_len) | **Not implemented (yet)** |
+| int libusb_get_port_path (libusb_context *ctx, libusb_device *dev, uint8_t *port_numbers, uint8_t port_numbers_len) | **Not implemented (deprecated)** |
 | libusb_device * libusb_get_parent (libusb_device *dev) | **Not implemented (yet)** |
 | uint8_t libusb_get_device_address (libusb_device *dev) | #libusbGetDeviceAddress: |
 | int libusb_get_device_speed (libusb_device *dev) | #libusbGetDeviceSpeed:  |
