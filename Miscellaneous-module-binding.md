@@ -4,6 +4,7 @@ The documentation on this page follow the same structure as the [corresponding l
 Each enumeration value can be accessed by calling a method having the name of the value on the corresponding class.
 
 For example: `LUErrorEnumeration LIBUSB_SUCCESS`.
+
 | libusb enumeration            | Pharo object                  |
 |:------------------------------|:------------------------------|
 | enum libusb_standard_request  | LUStandardRequestEnumeration  |
