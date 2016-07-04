@@ -36,9 +36,9 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | int libusb_get_max_iso_packet_size (libusb_device *dev, unsigned char endpoint) | **Not implemented (yet)** |
 | libusb_device * libusb_ref_device (libusb_device *dev) | #libusbRefDevice: |
 | void libusb_unref_device (libusb_device *dev) | #libusbUnrefDevice: |
-| int libusb_open (libusb_device *dev, libusb_device_handle **handle) | **Not implemented (yet)** |
+| int libusb_open (libusb_device *dev, libusb_device_handle **handle) | #libusbOpen:handle: |
 | libusb_device_handle * libusb_open_device_with_vid_pid (libusb_context *ctx, uint16_t vendor_id, uint16_t product_id) | **Not implemented (yet)** |
-| void 	libusb_close (libusb_device_handle *dev_handle) | **Not implemented (yet)** |
+| void 	libusb_close (libusb_device_handle *dev_handle) | #libusbClose: |
 | libusb_device * libusb_get_device (libusb_device_handle *dev_handle) | **Not implemented (yet)** |
 | int libusb_get_configuration (libusb_device_handle *dev, int *config) | **Not implemented (yet)** |
 | int libusb_set_configuration (libusb_device_handle *dev, int configuration) | **Not implemented (yet)** |
