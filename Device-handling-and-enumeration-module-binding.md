@@ -27,9 +27,9 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | void libusb_free_device_list (libusb_device **list, int unref_devices)       | #libusbFreeDeviceList:unrefDevices: |
 | uint8_t libusb_get_bus_number (libusb_device *dev)                           | #libusbGetBusNumber: |
 | uint8_t libusb_get_port_number (libusb_device *dev)                          | #libusbGetPortNumber: |
-| int libusb_get_port_numbers (libusb_device *dev, uint8_t *port_numbers, int port_numbers_len) | **Not implemented (yet)** |
+| int libusb_get_port_numbers (libusb_device *dev, uint8_t *port_numbers, int port_numbers_len) | #libusbGetPortNumbersForDevice:portNumbersArray:length: |
 | int libusb_get_port_path (libusb_context *ctx, libusb_device *dev, uint8_t *port_numbers, uint8_t port_numbers_len) | **Not implemented (deprecated)** |
-| libusb_device * libusb_get_parent (libusb_device *dev) | **Not implemented (yet)** |
+| libusb_device * libusb_get_parent (libusb_device *dev) | #libusbGetParent: |
 | uint8_t libusb_get_device_address (libusb_device *dev) | #libusbGetDeviceAddress: |
 | int libusb_get_device_speed (libusb_device *dev) | #libusbGetDeviceSpeed:  |
 | int libusb_get_max_packet_size (libusb_device *dev, unsigned char endpoint) | **Not implemented (yet)** |
