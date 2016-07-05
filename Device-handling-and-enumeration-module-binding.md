@@ -1,4 +1,4 @@
-The documentation on this page follow the same structure as the [corresponding libusb documentaiton page](http://libusb.sourceforge.net/api-1.0/group__dev.html).
+The documentation on this page follow the same structure as the [corresponding libusb documentation page](http://libusb.sourceforge.net/api-1.0/group__dev.html).
 
 ## Typedefs
 | libusb typedef                                           | Pharo object   |
