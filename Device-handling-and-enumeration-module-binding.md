@@ -1,10 +1,10 @@
 The documentation on this page follow the same structure as the [corresponding libusb documentaiton page](http://libusb.sourceforge.net/api-1.0/group__dev.html).
 
 ## Typedefs
-| libusb typedef                                           | Pharo object              |
-|:---------------------------------------------------------|:--------------------------|
-| typedef struct libusb_device libusb_device               | LUDevice                  |
-| typedef struct libusb_device_handle libusb_device_handle | **Not implemented (yet)** |
+| libusb typedef                                           | Pharo object   |
+|:---------------------------------------------------------|:---------------|
+| typedef struct libusb_device libusb_device               | LUDevice       |
+| typedef struct libusb_device_handle libusb_device_handle | LUDeviceHandle |
 
 ## Enumerations
 Each enumeration value can be accessed by calling a method having the name of the value on the
