@@ -41,7 +41,7 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | void 	libusb_close (libusb_device_handle *dev_handle) | #libusbClose: |
 | libusb_device * libusb_get_device (libusb_device_handle *dev_handle) | #libusbGetDevice: |
 | int libusb_get_configuration (libusb_device_handle *dev, int *config) | #libusbGetConfiguration:for: |
-| int libusb_set_configuration (libusb_device_handle *dev, int configuration) | **Not implemented (yet)** |
+| int libusb_set_configuration (libusb_device_handle *dev, int configuration) | #libusbSetConfiguration:for: |
 | int libusb_claim_interface (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
 | int libusb_release_interface (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
 | int libusb_set_interface_alt_setting (libusb_device_handle *dev, int interface_number, int alternate_setting) | **Not implemented (yet)** |
