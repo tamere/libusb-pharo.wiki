@@ -50,4 +50,4 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | int libusb_kernel_driver_active (libusb_device_handle *dev, int interface_number) | #libusbKernelDriverActiveFor:atInterfaceNumber: |
 | int libusb_detach_kernel_driver (libusb_device_handle *dev, int interface_number) | #libusbDetachKernelDriverFor:atInterfaceNumber: |
 | int libusb_attach_kernel_driver (libusb_device_handle *dev, int interface_number) | #libusbAttachKernelDriverFor:atInterfaceNumber: |
-| int libusb_set_auto_detach_kernel_driver (libusb_device_handle *dev, int enable) | **Not implemented (yet)** |
+| int libusb_set_auto_detach_kernel_driver (libusb_device_handle *dev, int enable) | #libusbSetAutoDetachKernelDriverFor:to: |
