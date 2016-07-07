@@ -42,12 +42,12 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | libusb_device * libusb_get_device (libusb_device_handle *dev_handle) | #libusbGetDevice: |
 | int libusb_get_configuration (libusb_device_handle *dev, int *config) | #libusbGetConfiguration:for: |
 | int libusb_set_configuration (libusb_device_handle *dev, int configuration) | #libusbSetConfiguration:for: |
-| int libusb_claim_interface (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
-| int libusb_release_interface (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
+| int libusb_claim_interface (libusb_device_handle *dev, int interface_number) | #libusbClaimInterfaceNumber:for: |
+| int libusb_release_interface (libusb_device_handle *dev, int interface_number) | #libusbReleaseInterfaceNumber:for: |
 | int libusb_set_interface_alt_setting (libusb_device_handle *dev, int interface_number, int alternate_setting) | **Not implemented (yet)** |
 | int libusb_clear_halt (libusb_device_handle *dev, unsigned char endpoint) | **Not implemented (yet)** |
 | int libusb_reset_device (libusb_device_handle *dev) | **Not implemented (yet)** |
-| int libusb_kernel_driver_active (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
-| int libusb_detach_kernel_driver (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
-| int libusb_attach_kernel_driver (libusb_device_handle *dev, int interface_number) | **Not implemented (yet)** |
+| int libusb_kernel_driver_active (libusb_device_handle *dev, int interface_number) | #libusbKernelDriverActiveFor:atInterfaceNumber: |
+| int libusb_detach_kernel_driver (libusb_device_handle *dev, int interface_number) | #libusbDetachKernelDriverFor:atInterfaceNumber: |
+| int libusb_attach_kernel_driver (libusb_device_handle *dev, int interface_number) | #libusbAttachKernelDriverFor:atInterfaceNumber: |
 | int libusb_set_auto_detach_kernel_driver (libusb_device_handle *dev, int enable) | **Not implemented (yet)** |
