@@ -14,11 +14,11 @@ For example: `LUErrorEnumeration LIBUSB_SUCCESS`.
 | enum libusb_capability        | LUCapabilityEnumeration       |
 
 ## Functions
-| libusb function                                          | LULibusb's message       |
-|:---------------------------------------------------------|:-------------------------|
-| int libusb_has_capability (uint32_t capability)          | #libusbHasCapability:    |
-| const char * libusb_error_name (int error_code)          | #libusbErrorNameForCode: |
-| const struct libusb_version * libusb_get_version (void)  | #libusbGetVersion        |
-| static uint16_t libusb_cpu_to_le16 (const uint16_t x)    | **Not implemented**      |
-| int libusb_setlocale (const char *locale)                | #libusbSetLocal:         |
-| const char * libusb_strerror (enum libusb_error errcode) | #libusbStrerrorForCode:  |
+| libusb function | LULibusb's message       |
+|:----------------|:-------------------------|
+| libusb_has_capability | #libusbHasCapability:    |
+| libusb_error_name | #libusbErrorNameForCode: |
+| libusb_get_version | #libusbGetVersion        |
+| libusb_cpu_to_le16 | **Not implemented**      |
+| libusb_setlocale | #libusbSetLocal:         |
+| libusb_strerror | #libusbStrerrorForCode:  |
