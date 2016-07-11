@@ -23,8 +23,8 @@ For example: `LULogLevelEnumeration LIBUSB_LOG_LEVEL_DEBUG`.
 | enum libusb_log_level | LULogLevelEnumeration |
 
 ## Functions
-| libusb function                                        | LULibusb's message            |
-|:-------------------------------------------------------|:------------------------------|
-| void libusb_set_debug (libusb_context *ctx, int level) | #libusbSetDebugContext:level: |
-| int libusb_init (libusb_context **context)             | #libusbInitContext:           |
-| void libusb_exit (struct libusb_context *ctx)          | #libusbExitContext:           |
+| libusb function  | LULibusb's message            |
+|:-----------------|:------------------------------|
+| libusb_set_debug | #libusbSetDebugContext:level: |
+| libusb_init | #libusbInitContext:           |
+| libusb_exit | #libusbExitContext:           |
