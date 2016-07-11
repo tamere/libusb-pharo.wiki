@@ -32,8 +32,8 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | libusb_device * libusb_get_parent (libusb_device *dev) | #libusbGetParent: |
 | uint8_t libusb_get_device_address (libusb_device *dev) | #libusbGetDeviceAddress: |
 | int libusb_get_device_speed (libusb_device *dev) | #libusbGetDeviceSpeed:  |
-| int libusb_get_max_packet_size (libusb_device *dev, unsigned char endpoint) | **Not implemented (yet)** |
-| int libusb_get_max_iso_packet_size (libusb_device *dev, unsigned char endpoint) | **Not implemented (yet)** |
+| int libusb_get_max_packet_size (libusb_device *dev, unsigned char endpoint) | #libusbGetMaxPacketSizeFor:endpoint: |
+| int libusb_get_max_iso_packet_size (libusb_device *dev, unsigned char endpoint) | #libusbGetMaxIsoPacketSizeFor:endpoint: |
 | libusb_device * libusb_ref_device (libusb_device *dev) | #libusbRefDevice: |
 | void libusb_unref_device (libusb_device *dev) | #libusbUnrefDevice: |
 | int libusb_open (libusb_device *dev, libusb_device_handle **handle) | #libusbOpen:handle: |
