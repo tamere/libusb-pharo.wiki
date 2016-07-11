@@ -44,8 +44,8 @@ For example: `LUSpeedEnumeration LIBUSB_SPEED_FULL`.
 | int libusb_set_configuration (libusb_device_handle *dev, int configuration) | #libusbSetConfiguration:for: |
 | int libusb_claim_interface (libusb_device_handle *dev, int interface_number) | #libusbClaimInterfaceNumber:for: |
 | int libusb_release_interface (libusb_device_handle *dev, int interface_number) | #libusbReleaseInterfaceNumber:for: |
-| int libusb_set_interface_alt_setting (libusb_device_handle *dev, int interface_number, int alternate_setting) | **Not implemented (yet)** |
-| int libusb_clear_halt (libusb_device_handle *dev, unsigned char endpoint) | **Not implemented (yet)** |
+| int libusb_set_interface_alt_setting (libusb_device_handle *dev, int interface_number, int alternate_setting) | #libusbSetInterfaceAltSettingFor:interfaceNumber:altSetting: |
+| int libusb_clear_halt (libusb_device_handle *dev, unsigned char endpoint) | #libusbClearHaltFor:endpoint: |
 | int libusb_reset_device (libusb_device_handle *dev) | #libusbResetDevice: |
 | int libusb_kernel_driver_active (libusb_device_handle *dev, int interface_number) | #libusbKernelDriverActiveFor:atInterfaceNumber: |
 | int libusb_detach_kernel_driver (libusb_device_handle *dev, int interface_number) | #libusbDetachKernelDriverFor:atInterfaceNumber: |
