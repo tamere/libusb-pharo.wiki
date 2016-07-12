@@ -5,6 +5,12 @@ The documentation on this page follow the same structure as the [corresponding l
 |:-------------------------|:--------------------------|
 | LIBUSB_HOTPLUG_MATCH_ANY | #LIBUSB_HOTPLUG_MATCH_ANY |
 
+## Typedefs
+| libusb typedef                 | Pharo object      |
+|:-------------------------------|:------------------|
+| libusb_hotplug_callback_handle | Integer           |
+| libusb_hotplug_callback_fn     | LUHotplugCallback |
+
 ## Enumerations
 Each enumeration value can be accessed by calling a method having the name of the value on the
 corresponding class.
