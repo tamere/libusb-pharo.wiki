@@ -19,5 +19,5 @@ For example: `LUHotplugFlagEnumeration LIBUSB_HOTPLUG_NO_FLAGS`.
 ## Functions
 | libusb function                    | LULibusb's message            |
 |:-----------------------------------|:------------------------------|
-| libusb_hotplug_register_callback   | #libusbHotplugRegisterCallbackForContext:events:flags:vendorId:productId:deviceClass:callback:userData:handle: |
-| libusb_hotplug_deregister_callback | #libusbHotplugDeregisterCallbackForContext:handle: |
+| libusb_hotplug_register_callback   | `#libusbHotplugRegisterCallbackForContext:events:flags:vendorId:productId:deviceClass:callback:userData:handle:` |
+| libusb_hotplug_deregister_callback | `#libusbHotplugDeregisterCallbackForContext:handle:` |
