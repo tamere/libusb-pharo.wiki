@@ -37,6 +37,21 @@ callBackHandle := context
 ] fork.
 ```
 
+If you plugged your device once, your `Transcript` should shows something like this:
+```
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+0x0268:0x0268
+a LUHotplugEventEnumeration(#LIBUSB_HOTPLUG_EVENT_DEVICE_ARRIVED)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+LUError: LIBUSB_ERROR_INTERRUPTED - System call interrupted (perhaps due to signal)
+```
+
 Once the message "Stopped event polling." appears, you can safely execute the two following lines to deregister the callback and exit the context.
 ```
 context deregisterHotplugCallbackFromHandle: callBackHandle.
