@@ -43,6 +43,9 @@ context deregisterHotplugCallbackFromHandle: callBackHandle.
 context exit.
 ```
 
+## Returning true or false in the callback's block?
+[Libusb documentation](http://libusb.sourceforge.net/api-1.0/group__hotplug.html#ga3d45c3fdf4d2e47a007fe2d9463b3f7f) specifies that **if the callback function returns true, it will be deregistered, else it will not**. So, beware of what your block returns!.
+
 ## Passing user's data to the callback
 It is possible to pass additional data to the callback. To do that, you need your data to be external and pass the handle to the registering function.
 
