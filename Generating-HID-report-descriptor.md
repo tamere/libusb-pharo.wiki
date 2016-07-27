@@ -41,36 +41,39 @@ HIDReportDescriptor new
 	collectionType: #Application with: [ :reportDesc |
 		reportDesc
 			usageId: 1; "Pointer"
-			usageMinimum: 1;
-			usageMaximum: 3;
-			logicalMinimum: 0;
-			logicalMaximum: 1;
-			reportCount: 3;
-			reportSize: 1;
-			addInputConfiguredBy: [ :input |
-				input
-					beData;
-					variable;
-					absolute ];
-			reportCount: 1;
-			reportSize: 5;
-			addInputConfiguredBy: [ :input |
-				input
-					constant;
-					variable;
-					absolute ];
-			usagePageId: 1; "Generic Desktop"
-			usageId: 16r30; "X"
-			usageId: 26r31; "Y"
-			logicalMinimum: -127;
-			logicalMaximum: 127;
-			reportSize: 8;
-			reportCount: 2;
-			addInputConfiguredBy: [ :input |
-				input
-					beData;
-					variable;
-					relative ] ];
+			collectionType: #Physical with: [
+				reportDesc
+					usagePageId: 9; "Button"
+					usageMinimum: 1;
+					usageMaximum: 3;
+					logicalMinimum: 0;
+					logicalMaximum: 1;
+					reportCount: 3;
+					reportSize: 1;
+					addInputConfiguredBy: [ :input |
+						input
+							beData;
+							variable;
+							absolute ];
+					reportCount: 1;
+					reportSize: 5;
+					addInputConfiguredBy: [ :input |
+						input
+							constant;
+							variable;
+							absolute ];
+					usagePageId: 1; "Generic Desktop"
+					usageId: 16r30; "X"
+					usageId: 26r31; "Y"
+					logicalMinimum: -127;
+					logicalMaximum: 127;
+					reportSize: 8;
+					reportCount: 2;
+					addInputConfiguredBy: [ :input |
+						input
+							beData;
+							variable;
+							relative ] ] ];
 	yourself
 ```
 
