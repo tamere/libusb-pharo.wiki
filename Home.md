@@ -3,9 +3,16 @@ All the documentation to use this library will be stored here. See the README.md
 Navigate the subsection for more details about the mapping.
 
 ## Libusb binding
+- [Device handling and enumeration module binding](https://github.com/tamerescrl/libusb-pharo/wiki/Device-handling-and-enumeration-module-binding)
+- [Device hotplug event notification binding](https://github.com/tamerescrl/libusb-pharo/wiki/Device-hotplug-event-notification-binding)
+- [Library initialization deinitialization module binding](https://github.com/tamerescrl/libusb-pharo/wiki/Library-initialization-deinitialization-module-binding)
+- [Miscellaneous module binding](https://github.com/tamerescrl/libusb-pharo/wiki/Miscellaneous-module-binding)
+- [React to hotplug notifications](https://github.com/tamerescrl/libusb-pharo/wiki/React-to-hotplug-notifications)
+- [Synchronous device I O module binding](https://github.com/tamerescrl/libusb-pharo/wiki/Synchronous-device-I-O-module-binding)
+- [USB descriptors module binding](https://github.com/tamerescrl/libusb-pharo/wiki/USB-descriptors-module-binding)
 
 ## Human Device Interface
-- [About HID reports](https://github.com/tamerescrl/libusb-pharo/wiki/About-HID-reports)
 - [About the HID report descriptor](https://github.com/tamerescrl/libusb-pharo/wiki/About-the-HID-report-descriptor)
 - [Generating HID report descriptor](https://github.com/tamerescrl/libusb-pharo/wiki/Generating-HID-report-descriptor)
+- [About HID reports](https://github.com/tamerescrl/libusb-pharo/wiki/About-HID-reports)
 - [Get and parse HID reports](https://github.com/tamerescrl/libusb-pharo/wiki/Get-and-parse-HID-reports)
