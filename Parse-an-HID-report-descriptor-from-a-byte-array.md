@@ -1,1 +1,1 @@
-*TODO*
+Usually, a device have its report descriptor so [using the backend](https://github.com/tamerescrl/libusb-pharo/wiki/How-to-use-an-HIDBackend).
