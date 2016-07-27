@@ -47,7 +47,7 @@ By reading this descriptor, you know that:
 0x75, 0x01,                    //     REPORT_SIZE (1)
 0x81, 0x02,                    //     INPUT (Data,Var,Abs)
 ```
-- The 5 other bits of the first byte contains constant values (used for padding).
+- The 5 other bits of the first byte contains constant values (`INPUT (Cnst,Var,Abs)`) (used for padding).
 ```
 0x95, 0x01,                    //     REPORT_COUNT (1)
 0x75, 0x05,                    //     REPORT_SIZE (5)
@@ -64,3 +64,7 @@ By reading this descriptor, you know that:
 0x95, 0x02,                    //     REPORT_COUNT (2)
 0x81, 0x06,                    //     INPUT (Data,Var,Rel)
 ```
+
+Remarks:
+- The [HID specification](http://www.usb.org/developers/hidpage/HID1_11.pdf) specify that HID report do not define an encodage for non-integer values.
+- All value are either unsigned integers or signed integers.
