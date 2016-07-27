@@ -65,6 +65,6 @@ By reading this descriptor, you know that:
 0x81, 0x06,                    //     INPUT (Data,Var,Rel)
 ```
 
-Remarks:
+## Remarks:
 - The [HID specification](http://www.usb.org/developers/hidpage/HID1_11.pdf) specify that HID report do not define an encodage for non-integer values.
 - All value are either unsigned integers or signed integers.
