@@ -13,3 +13,6 @@ As you can observe in class side of `HIDReportDescriptor`, the class can create 
 - `Stream` of hexadecimal `Character`s,
 - Hexadecimal `String`
 - `FileReference` of a text file holding an hexadecimal `String`
+
+## Remarks:
+- There are different possibilities to export an HIDReportDescriptor for later retrieving without having to connect the device detailed [here](https://github.com/tamerescrl/libusb-pharo/wiki/Exporting-an-HIDReportDescriptor).
