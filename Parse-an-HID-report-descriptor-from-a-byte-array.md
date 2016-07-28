@@ -10,7 +10,6 @@ HIDReportDescriptor fromByteArray: aByteArray.
 As you can observe in class side of `HIDReportDescriptor`, the class can create instances from different objects:
 - `Stream` of bytes,
 - `ByteArray`
-- `FileReference` of a binary file.
 - `Stream` of hexadecimal `Character`s,
 - Hexadecimal `String`
 - `FileReference` of a text file holding an hexadecimal `String`
