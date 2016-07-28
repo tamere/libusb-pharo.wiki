@@ -10,7 +10,7 @@ backend
     takeDeviceControl.
 
 reportDescriptor := backend reportDescriptor. "This returns a byte array to be parsed."
-reportDescriptor getReportFromControlPipeWithType: HIDBackend GET_REPORT withId: 0.
+reportDescriptor getReportFromControlPipeWithType: HIDBackend GET_REPORT withId: 0. "This returns a byte array containing the report."
 
 backend
     releaseDeviceControl;
