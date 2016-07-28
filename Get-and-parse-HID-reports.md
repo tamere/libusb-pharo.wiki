@@ -23,3 +23,20 @@ backend getReportFromInterruptOutPipeWithType: reportType id: reportId
 ```
 
 ## Parsing hid reports
+```
+b := HIDSimulatedBackend vid: 16r1234 pid: 16r5678.
+
+b
+	open;
+	takeDeviceControl.
+	
+report := b getReportFromControlPipeWithType: HIDBackend GET_REPORT id: 0.
+
+b reportDescriptor generateReportStructures first parse: report.
+
+b
+	releaseDeviceControl;
+	close
+```
+
+In this example, `b reportDescriptor generateReportStructures first parse: report` returns an array with inside the value of the sensors grouped according to the *report descriptor* description.
