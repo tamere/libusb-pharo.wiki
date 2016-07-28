@@ -1,1 +1,18 @@
-*TODO*
+The `HIDBackend` object provides generic methods to use a specific backend by [subclassing it](https://github.com/tamerescrl/libusb-pharo/wiki/How-to-create-a-new-HIDBackend). In the following examples, we are using the `HIDSimulatedBackend` but the explanations are valid for any backend used.
+
+## Communicate with an hid device
+**Ensure that you have write access on the device before executing the following code.**
+```
+backend := HIDSimulatedBackend vid: deviceVid pid: devicePid.
+
+backend
+    open;
+    takeDeviceControl.
+
+reportDescriptor := backend reportDescriptor. "This returns a byte array to be parsed."
+reportDescriptor getReportFromControlPipeWithType: HIDBackend GET_REPORT withId: 0.
+
+backend
+    releaseDeviceControl;
+    close
+```
