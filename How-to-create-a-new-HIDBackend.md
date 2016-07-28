@@ -14,3 +14,7 @@ This package can be used as a canva to see how to implement a new backend.
 - `#setIdle:forId:`: Set the idle time for the report id given as parameter (see hid spec for more details).
 - `#setReport:withType:id:`: Set the report with the id/type given as parameter. The report given as parameter must be a byte array.
 - `#setReportProtocol`: The the protocol to be "report" (see hid spec for more details).
+- `#open`: Defines actions to do before taking the control of the device.
+- `#close`: Defines actions to do after releasing the control device.
+- `#releaseDeviceControl`: Actions to release the control of the device.
+- `#takeDeviceControl`: Actions to take the control of the device.
