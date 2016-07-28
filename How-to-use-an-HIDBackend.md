@@ -11,6 +11,7 @@ backend
 
 "This returns a byte array to be parsed."
 reportDescriptor := backend reportDescriptor.
+
 "This returns a byte array containing the report."
 reportDescriptor
     getReportFromControlPipeWithType: HIDBackend GET_REPORT withId: 0.
