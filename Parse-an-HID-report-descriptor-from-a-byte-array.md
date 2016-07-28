@@ -8,8 +8,10 @@ HIDReportDescriptor fromByteArray: aByteArray.
 
 ## Other instance-creation methods of HIDReportDescriptor
 As you can observe in class side of `HIDReportDescriptor`, the class can create instances from different objects:
+
+| Type of object                                                 | Method                 |
 |:---------------------------------------------------------------|:-----------------------|
-|`Stream` of bytes                                               | `#fromByteStream:`     |
+| `Stream` of bytes                                              | `#fromByteStream:`     |
 | `ByteArray`                                                    | `#fromByteArray:`      |
 | `Stream` of hexadecimal `Character`s                           | `#fromHexStringStream:`|
 | Hexadecimal `String`                                           | `#fromHexString:`      |
