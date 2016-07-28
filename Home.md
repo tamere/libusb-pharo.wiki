@@ -17,5 +17,6 @@ Navigate the subsection for more details about the mapping.
 - [Generating HID report descriptor](https://github.com/tamerescrl/libusb-pharo/wiki/Generating-HID-report-descriptor)
 - [Exporting an HIDReportDescriptor](https://github.com/tamerescrl/libusb-pharo/wiki/Exporting-an-HIDReportDescriptor)
 - [About HID reports](https://github.com/tamerescrl/libusb-pharo/wiki/About-HID-reports)
+- [How to use an HIDBackend](https://github.com/tamerescrl/libusb-pharo/wiki/How-to-use-an-HIDBackend)
 - [Get and parse HID reports](https://github.com/tamerescrl/libusb-pharo/wiki/Get-and-parse-HID-reports)
 - [How to create a new HIDBackend](https://github.com/tamerescrl/libusb-pharo/wiki/How-to-create-a-new-HIDBackend)
