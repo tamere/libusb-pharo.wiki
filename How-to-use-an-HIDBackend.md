@@ -20,3 +20,5 @@ backend
     releaseDeviceControl;
     close
 ```
+
+Now that you know how to fetch reports from the device, it's time to learn [how to interpret them](https://github.com/tamerescrl/libusb-pharo/wiki/Get-and-parse-HID-reports)!
