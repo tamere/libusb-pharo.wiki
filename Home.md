@@ -14,6 +14,7 @@ Navigate the subsection for more details about the mapping.
 ## Human Device Interface
 - [About the HID report descriptor](https://github.com/tamerescrl/libusb-pharo/wiki/About-the-HID-report-descriptor)
 - [Parse an HID report descriptor from a byte array](https://github.com/tamerescrl/libusb-pharo/wiki/Parse-an-HID-report-descriptor-from-a-byte-array)
+- [Developer note about report descriptor parsing](https://github.com/tamerescrl/libusb-pharo/wiki/Developer-note-about-report-descriptor-parsing)
 - [Generating HID report descriptor](https://github.com/tamerescrl/libusb-pharo/wiki/Generating-HID-report-descriptor)
 - [Exporting an HIDReportDescriptor](https://github.com/tamerescrl/libusb-pharo/wiki/Exporting-an-HIDReportDescriptor)
 - [About HID reports](https://github.com/tamerescrl/libusb-pharo/wiki/About-HID-reports)
