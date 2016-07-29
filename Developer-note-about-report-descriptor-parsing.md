@@ -25,3 +25,9 @@ According to section 6.2.2.2 of the [HID spec](http://www.usb.org/developers/hid
 `HIDShortItemParser` and `HIDLongItemParser` are the classes that parse respectively short items and long items from a byte stream. `HIDReportDescriptorItemsParser` uses instances of these two classes to parse a byte stream holding a report descriptor. The result of `HIDReportDescriptorItemsParser>>#parse:` is a list of `HIDShortItem` and `HIDLongItem`.
 
 ## Objects parsing
+Once the items are parsed, the `HumanInterfaceDevice` package creates `HIDObject`s. These objects are not defined by the specification. This is just a concept added to be able to represent type/tag combination in an object-oriented way.
+
+For example, an `HIDShortItem` with the type `1` and the tag `2` will create an `HIDLogicalMaximum` object.
+
+### HIDReportDescriptorParser
+The `HIDReportDescriptorParser` provides the `#parse:` methods that generate an array of `HIDObject`s from a stream of byte (this object inherit from `HIDReportDescriptorItemsParser` and calls its super class `#parse:` message on the stream and then convert these `HIDItem`s as `HIDObject`s.
