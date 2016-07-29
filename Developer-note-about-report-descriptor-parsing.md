@@ -11,7 +11,7 @@ According to the [HID spec](http://www.usb.org/developers/hidpage/HID1_11.pdf) (
 1. Short items
 2. Long items
 
-Since the specification do not use long items (they are reserved for future use), their format is not detailed here (have a look at [HID spec](http://www.usb.org/developers/hidpage/HID1_11.pdf) (section 6.2.2.3).
+Since the specification do not use long items (they are reserved for future use), their format is not detailed here (have a look at [HID spec](http://www.usb.org/developers/hidpage/HID1_11.pdf) section 6.2.2.3).
 
 ### Short item format
 According to section 6.2.2.2 of the [HID spec](http://www.usb.org/developers/hidpage/HID1_11.pdf), short items are formated as follow:
