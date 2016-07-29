@@ -22,6 +22,6 @@ According to section 6.2.2.2 of the [HID spec](http://www.usb.org/developers/hid
 | 1 - 4| Data    |
 
 ### HIDItemParser
-`HIDShortItemParser` and `HIDLongItemParser` are the classes that parse respectively short items and long items from a byte array. `HIDReportDescriptorItemsParser` uses instances of these two classes to parse a byte stream holding a report descriptor. The result of `HIDReportDescriptorItemsParser>>#parse:` is a list of `HIDShortItem` and `HIDLongItem`.
+`HIDShortItemParser` and `HIDLongItemParser` are the classes that parse respectively short items and long items from a byte stream. `HIDReportDescriptorItemsParser` uses instances of these two classes to parse a byte stream holding a report descriptor. The result of `HIDReportDescriptorItemsParser>>#parse:` is a list of `HIDShortItem` and `HIDLongItem`.
 
 ## Objects parsing
